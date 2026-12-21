@@ -1,71 +1,119 @@
 #EXTM3U
 #EXTINF:-1 group-title="央视·省流" tvg-name="CCTV-5 体育",CCTV-5 体育
-http://gslbmgsplive.miguvideo.com/migu/kailu/cctv5hd265/51/20191230/index.m3u8?msisdn=7b6360f7d73aace230e6b3060022a169&mdspid=&spid=699004&netType=0&sid=5500516171&pid=2028597139&timestamp=20261221183006&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=641886683&ParentNodeID=-99&assertID=5500516171&client_ip=180.153.160.8&SecurityKey=20261221183006&promotionId=&mvid=5102048712&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h265&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=c4206b63d70cc14888dcfa3a784fa070&ddCalcu=0c74v02aa0wf6a4b8673ad37a0fcccd18488&sv=10004&ct=android
+http://gslbmgsplive.miguvideo.com/migu/kailu/cctv5hd265/51/20191230/index.m3u8?msisdn=a9983453216b71b462d589fb44f25f93&mdspid=&spid=699004&netType=0&sid=5500516171&pid=2028597139&timestamp=20261221193006&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=641886683&ParentNodeID=-99&assertID=5500516171&client_ip=180.153.160.8&SecurityKey=20261221193006&promotionId=&mvid=5102048712&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h265&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=f7c2492fefc36f696bb9d961f29c2a7f&ddCalcu=ff77vaca22wc4a9922ff1e6f9cd396bfb669&sv=10004&ct=android
 #EXTINF:-1 group-title="央视·省流" tvg-name="CCTV-5+ 体育赛事",CCTV-5+ 体育赛事
-http://gslbmgsplive.miguvideo.com/wd_r2/cctv/cctv5plusnew/1200/index.m3u8?msisdn=7b77bff822d290fe95154611d41a4de9&mdspid=&spid=699004&netType=0&sid=5500516288&pid=2028597139&timestamp=20261221183007&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=641886773&ParentNodeID=-99&assertID=5500516288&client_ip=180.153.160.8&SecurityKey=20261221183007&promotionId=&mvid=5102048803&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=d6fb561a62fa4ec45ec8ba7a4d0afd66&ddCalcu=6d66vdfafbxa5a06d14aa672afba84ceec54&sv=10004&ct=android
+http://gslbmgsplive.miguvideo.com/wd_r2/cctv/cctv5plusnew/1200/index.m3u8?msisdn=6efb916c922688216ba742a72fae932b&mdspid=&spid=699004&netType=0&sid=5500516288&pid=2028597139&timestamp=20261221193007&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=641886773&ParentNodeID=-99&assertID=5500516288&client_ip=180.153.160.8&SecurityKey=20261221193007&promotionId=&mvid=5102048803&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=ce3c92a6a999fb95af71f211462e5129&ddCalcu=9c2ev13a5cxe9a226a461a1929f91f7bf9a5&sv=10004&ct=android
+#EXTINF:-1 group-title="卫视频道" tvg-name="浙江卫视",浙江卫视
+http://192.168.2.83:8771/zjws.m3u8
+#EXTINF:-1 group-title="卫视频道" tvg-name="湖南卫视",湖南卫视
+http://192.168.2.83:8771/hnws.m3u8
+#EXTINF:-1 group-title="卫视频道" tvg-name="湖北卫视",湖北卫视
+http://192.168.2.83:8771/hbws.m3u8
+#EXTINF:-1 group-title="卫视频道" tvg-name="广西卫视",广西卫视
+http://192.168.2.83:8771/gxws.m3u8
+#EXTINF:-1 group-title="卫视频道" tvg-name="黑龙江卫视",黑龙江卫视
+http://192.168.2.83:8771/hljws.m3u8
+#EXTINF:-1 group-title="卫视频道" tvg-name="重庆卫视",重庆卫视
+http://192.168.2.83:8771/cqws.m3u8
+#EXTINF:-1 group-title="卫视频道" tvg-name="深圳卫视",深圳卫视
+http://192.168.2.83:8771/szws.m3u8
+#EXTINF:-1 group-title="卫视频道" tvg-name="四川卫视",四川卫视
+http://192.168.2.83:8771/scws.m3u8
+#EXTINF:-1 group-title="卫视频道" tvg-name="东南卫视",东南卫视
+http://192.168.2.83:8771/dnws.m3u8
+#EXTINF:-1 group-title="卫视频道" tvg-name="江西卫视",江西卫视
+http://192.168.2.83:8771/jxws.m3u8
+#EXTINF:-1 group-title="卫视频道" tvg-name="辽宁卫视",辽宁卫视
+http://192.168.2.83:8771/lnws.m3u8
+#EXTINF:-1 group-title="卫视频道" tvg-name="安徽卫视",安徽卫视
+http://192.168.2.83:8771/ahws.m3u8
+#EXTINF:-1 group-title="卫视频道" tvg-name="河北卫视",河北卫视
+http://192.168.2.83:8771/hebws.m3u8
+#EXTINF:-1 group-title="卫视频道" tvg-name="山东卫视",山东卫视
+http://192.168.2.83:8771/sdws.m3u8
+#EXTINF:-1 group-title="卫视频道" tvg-name="天津卫视",天津卫视
+http://192.168.2.83:8771/tjws.m3u8
+#EXTINF:-1 group-title="卫视频道" tvg-name="吉林卫视",吉林卫视
+http://192.168.2.83:8771/jlws.m3u8
+#EXTINF:-1 group-title="卫视频道" tvg-name="陕西卫视",陕西卫视
+http://192.168.2.83:8771/saxws.m3u8
+#EXTINF:-1 group-title="卫视频道" tvg-name="宁夏卫视",宁夏卫视
+http://192.168.2.83:8771/nxws.m3u8
+#EXTINF:-1 group-title="卫视频道" tvg-name="内蒙古卫视",内蒙古卫视
+http://192.168.2.83:8771/nmgws.m3u8
+#EXTINF:-1 group-title="卫视频道" tvg-name="云南卫视",云南卫视
+http://192.168.2.83:8771/ynws.m3u8
+#EXTINF:-1 group-title="卫视频道" tvg-name="山西卫视",山西卫视
+http://192.168.2.83:8771/shanxiws.m3u8
+#EXTINF:-1 group-title="卫视频道" tvg-name="甘肃卫视",甘肃卫视
+http://192.168.2.83:8771/gsws.m3u8
+#EXTINF:-1 group-title="卫视频道" tvg-name="青海卫视",青海卫视
+http://192.168.2.83:8771/qhws.m3u8
+#EXTINF:-1 group-title="卫视频道" tvg-name="西藏卫视",西藏卫视
+http://192.168.2.83:8771/xizangws.m3u8
 #EXTINF:-1 group-title="芒果TV" tvg-name="金鹰卡通",金鹰卡通
-https://padhw.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTgwLjE1My4xNjAuOCZ0ZXJtPTQmbWFjaWQ9ZDlkY2RmMDYtN2MyNC00NjFiLTkyYmMtNjUzNDBkMjFmNTU5JnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWh3X3Bob25lJmVzPTE3OTc4Nzc4NDMmdXVpZD0zMTc4N2E2ZmM4Y2M0NjgyOTFlZjM3YTJhYTRjNzdiYSZzPTM2ZDk3YTg0MTRmNzI5N2NmZjhlYmQwNDY3MTUxYzM1JnVpZD0mbmR2PXBjX3dlYi1pbWdvdHYtcGNoNS0xLjIuMyZ2PTImYXM9MCZfY2FyQ29kZT0w/JYKTMPP360.m3u8
+https://padqq.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTgwLjE1My4xNjAuOCZ0ZXJtPTQmbWFjaWQ9ZDlkY2RmMDYtN2MyNC00NjFiLTkyYmMtNjUzNDBkMjFmNTU5JnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPXFxX3Bob25lX2xpdmUmZXM9MTc5Nzg4MTQ0NiZ1dWlkPTA2MjNiNzFkZjI5MzQ5OWJhNTRkYmVhODI1NTk5MzY1JnM9ZjY5NWM5YjQ3MTc5OWQ5NGY4MjIwNmUxNzJjMTc2OGEmdWlkPSZuZHY9cGNfd2ViLWltZ290di1wY2g1LTEuMi4zJnY9MiZhcz0wJl9jYXJDb2RlPTA,/JYKTMPP360.m3u8
 #EXTINF:-1 group-title="芒果TV" tvg-name="快乐购",快乐购
-https://padqq.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTgwLjE1My4xNjAuOCZ0ZXJtPTQmbWFjaWQ9ZDlkY2RmMDYtN2MyNC00NjFiLTkyYmMtNjUzNDBkMjFmNTU5JnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPXFxX3Bob25lX2xpdmUmZXM9MTc5Nzg3Nzg0NiZ1dWlkPWJiY2YwMTdhNzYzZDRmMzRhYmFkNTQ0YTAwNzIxZDViJnM9MGM0NmNjNjA1NzA1NzM3YjBiYWQ4ZjAxNDk2MzEzNjQmdWlkPSZuZHY9cGNfd2ViLWltZ290di1wY2g1LTEuMi4zJnY9MiZhcz0wJl9jYXJDb2RlPTA,/KLGMPP360.m3u8
+https://padhw.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTgwLjE1My4xNjAuOCZ0ZXJtPTQmbWFjaWQ9ZDlkY2RmMDYtN2MyNC00NjFiLTkyYmMtNjUzNDBkMjFmNTU5JnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWh3X3Bob25lJmVzPTE3OTc4ODE0NDcmdXVpZD0zM2JmMGRkNTYxMmE0NjhiOTg3NDQ2Nzk4NjdlZDBhZiZzPTRiMTQ0ZjJjYWQ3MjBmNjE2OWYyZWNhYzhmZmI3MzU5JnVpZD0mbmR2PXBjX3dlYi1pbWdvdHYtcGNoNS0xLjIuMyZ2PTImYXM9MCZfY2FyQ29kZT0w/KLGMPP360.m3u8
 #EXTINF:-1 group-title="芒果TV" tvg-name="湖南经视",湖南经视
-https://padqq.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTgwLjE1My4xNjAuOCZ0ZXJtPTQmbWFjaWQ9ZDlkY2RmMDYtN2MyNC00NjFiLTkyYmMtNjUzNDBkMjFmNTU5JnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPXFxX3Bob25lX2xpdmUmZXM9MTc5Nzg3Nzg0OCZ1dWlkPTY0ZGMyN2E3Y2ViODQzNWI5MzI0OWFmNzcyYjA3ZThmJnM9MDM1YTNjMzIwYjhmNGY5M2UwYTQ4ZWFkNDM2MDcwNGImdWlkPSZuZHY9cGNfd2ViLWltZ290di1wY2g1LTEuMi4zJnY9MiZhcz0wJl9jYXJDb2RlPTA,/HNJSMPP360.m3u8
+https://padhw.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTgwLjE1My4xNjAuOCZ0ZXJtPTQmbWFjaWQ9ZDlkY2RmMDYtN2MyNC00NjFiLTkyYmMtNjUzNDBkMjFmNTU5JnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWh3X3Bob25lJmVzPTE3OTc4ODE0NTQmdXVpZD05Njg5YTYxNGU0ZDM0YTRjYjJhYTYxOTVlMTFkNjBlMSZzPTEwNDdjZWIzMzQ3NTkyODBlNGY0NzA5NDE2Y2VjZDVjJnVpZD0mbmR2PXBjX3dlYi1pbWdvdHYtcGNoNS0xLjIuMyZ2PTImYXM9MCZfY2FyQ29kZT0w/HNJSMPP360.m3u8
 #EXTINF:-1 group-title="芒果TV" tvg-name="湖南娱乐",湖南娱乐
-https://padqq.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTgwLjE1My4xNjAuOCZ0ZXJtPTQmbWFjaWQ9ZDlkY2RmMDYtN2MyNC00NjFiLTkyYmMtNjUzNDBkMjFmNTU5JnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPXFxX3Bob25lX2xpdmUmZXM9MTc5Nzg3Nzg0OSZ1dWlkPTIyMTg4NzlhNjk1MjRhZThhM2NhNWNmYWU3OThmNDc3JnM9NDM0Nzk5ZTQ4Y2M4YWU5ZDA1ZjMyODA4NzdkOGNiNmYmdWlkPSZuZHY9cGNfd2ViLWltZ290di1wY2g1LTEuMi4zJnY9MiZhcz0wJl9jYXJDb2RlPTA,/HNYLMPP360.m3u8
+https://padqq.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTgwLjE1My4xNjAuOCZ0ZXJtPTQmbWFjaWQ9ZDlkY2RmMDYtN2MyNC00NjFiLTkyYmMtNjUzNDBkMjFmNTU5JnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPXFxX3Bob25lX2xpdmUmZXM9MTc5Nzg4MTQ1NiZ1dWlkPWM0M2U1NGY4NzBkZDQwZjlhZDQ1ZDE0MGFkMDY4M2ExJnM9OTA0MjRlNGJhNDQ5MTFhY2M2ZmZlYWVkYTEzYjAwZDgmdWlkPSZuZHY9cGNfd2ViLWltZ290di1wY2g1LTEuMi4zJnY9MiZhcz0wJl9jYXJDb2RlPTA,/HNYLMPP360.m3u8
 #EXTINF:-1 group-title="芒果TV" tvg-name="湖南电影",湖南电影
-https://padqq.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTgwLjE1My4xNjAuOCZ0ZXJtPTQmbWFjaWQ9ZDlkY2RmMDYtN2MyNC00NjFiLTkyYmMtNjUzNDBkMjFmNTU5JnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPXFxX3Bob25lX2xpdmUmZXM9MTc5Nzg3Nzg1MCZ1dWlkPTFlMDljMjRmZjU0OTRkZDJhMDNkODdmZjk0M2MyNWVlJnM9N2NkNWEzNWQyMTYyNWY3ZWYxMGI3ZTEwZWZkM2VlNDcmdWlkPSZuZHY9cGNfd2ViLWltZ290di1wY2g1LTEuMi4zJnY9MiZhcz0wJl9jYXJDb2RlPTA,/HNDYMPP360.m3u8
+https://padqq.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTgwLjE1My4xNjAuOCZ0ZXJtPTQmbWFjaWQ9ZDlkY2RmMDYtN2MyNC00NjFiLTkyYmMtNjUzNDBkMjFmNTU5JnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPXFxX3Bob25lX2xpdmUmZXM9MTc5Nzg4MTQ1OSZ1dWlkPTZlOWI0ZDc3MzdjODQ0NDg4ZGFlZDhkOTE3NWNjNGI5JnM9NzdlMGU2NzU3ZGUzNWU2ZDQ1Y2M5MTY4NzBiNjdmODYmdWlkPSZuZHY9cGNfd2ViLWltZ290di1wY2g1LTEuMi4zJnY9MiZhcz0wJl9jYXJDb2RlPTA,/HNDYMPP360.m3u8
 #EXTINF:-1 group-title="芒果TV" tvg-name="湖南都市",湖南都市
-https://padhw.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTgwLjE1My4xNjAuOCZ0ZXJtPTQmbWFjaWQ9ZDlkY2RmMDYtN2MyNC00NjFiLTkyYmMtNjUzNDBkMjFmNTU5JnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWh3X3Bob25lJmVzPTE3OTc4Nzc4NTAmdXVpZD02OTAxMmQxMmMyNzM0NzhlOWE2ZTg1NTBkZGM5MWEyYyZzPWM5ZGU5MzM2ZTI1OTVkZTZiZWY4YzE4NmIxODQ0ODExJnVpZD0mbmR2PXBjX3dlYi1pbWdvdHYtcGNoNS0xLjIuMyZ2PTImYXM9MCZfY2FyQ29kZT0w/HNDSMPP360.m3u8
+https://padqq.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTgwLjE1My4xNjAuOCZ0ZXJtPTQmbWFjaWQ9ZDlkY2RmMDYtN2MyNC00NjFiLTkyYmMtNjUzNDBkMjFmNTU5JnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPXFxX3Bob25lX2xpdmUmZXM9MTc5Nzg4MTQ2MSZ1dWlkPWNkYzIyZTE5YTM5OTRjODA5ODUzZGFjYzg2MGZhMzVhJnM9NjBjODdiMzM3ZWUyMDZjM2IxNDU3NDNmZjE2NDhhMDkmdWlkPSZuZHY9cGNfd2ViLWltZ290di1wY2g1LTEuMi4zJnY9MiZhcz0wJl9jYXJDb2RlPTA,/HNDSMPP360.m3u8
 #EXTINF:-1 group-title="芒果TV" tvg-name="湖南电视剧",湖南电视剧
-https://padqq.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTgwLjE1My4xNjAuOCZ0ZXJtPTQmbWFjaWQ9ZDlkY2RmMDYtN2MyNC00NjFiLTkyYmMtNjUzNDBkMjFmNTU5JnFpZD0mcmF1dGhfZW5hYmxlPW9mZiZjZG5leF9pZD1xcV9waG9uZV9saXZlJmVzPTE3OTc4Nzc4NTcmdXVpZD1hMDBiY2I3ZjVlZDc0OTFkYjZiOTJlODA4MDdlMjYyYSZzPTUzZjg0MTcxYjkxMjM2NjU3NjM4MTRjNDY0NmRmMDIzJnVpZD0mbmR2PXBjX3dlYi1pbWdvdHYtcGNoNS0xLjIuMyZ2PTImYXM9MCZfY2FyQ29kZT0w/HNDSJMPP360.m3u8
+https://padal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTgwLjE1My4xNjAuOCZ0ZXJtPTQmbWFjaWQ9ZDlkY2RmMDYtN2MyNC00NjFiLTkyYmMtNjUzNDBkMjFmNTU5JnFpZD0mcmF1dGhfZW5hYmxlPW9mZiZjZG5leF9pZD1hbF9waG9uZTMmZXM9MTc5Nzg4MTQ3MCZ1dWlkPWMxNDA1Mjg4NmI4NDQzMzdhNGViM2MwOWRkYzU5MzVhJnM9ODY3ZTgwZmI3NmY2ODg2Y2EwY2UxMTg0NzFjMDUxMDcmdWlkPSZuZHY9cGNfd2ViLWltZ290di1wY2g1LTEuMi4zJnY9MiZhcz0wJl9jYXJDb2RlPTA,/HNDSJMPP360.m3u8
 #EXTINF:-1 group-title="芒果TV" tvg-name="金鹰纪实",金鹰纪实
-https://padqq.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTgwLjE1My4xNjAuOCZ0ZXJtPTQmbWFjaWQ9ZDlkY2RmMDYtN2MyNC00NjFiLTkyYmMtNjUzNDBkMjFmNTU5JnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPXFxX3Bob25lX2xpdmUmZXM9MTc5Nzg3Nzg2MCZ1dWlkPTg4YmFmNGZhNjI2NzRmMDY4NWVlZGEyZTJhMmNjNjVlJnM9ZjgxZjhiZTg2ZWRiOWQ2ZTQ4NzQ0ZTI0MWZjZjAzOTEmdWlkPSZuZHY9cGNfd2ViLWltZ290di1wY2g1LTEuMi4zJnY9MiZhcz0wJl9jYXJDb2RlPTA,/JYJSMPP360.m3u8
+https://padqq.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTgwLjE1My4xNjAuOCZ0ZXJtPTQmbWFjaWQ9ZDlkY2RmMDYtN2MyNC00NjFiLTkyYmMtNjUzNDBkMjFmNTU5JnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPXFxX3Bob25lX2xpdmUmZXM9MTc5Nzg4MTQ3MCZ1dWlkPTQ2Y2Q3YjAxZjczNTQ4MWI5NWI0OTIyYmM3YjAzZDM5JnM9MzNjZjYzZjUyMzkxZTA1Yzc0M2JjYTQyOTliMWIwNDgmdWlkPSZuZHY9cGNfd2ViLWltZ290di1wY2g1LTEuMi4zJnY9MiZhcz0wJl9jYXJDb2RlPTA,/JYJSMPP360.m3u8
 #EXTINF:-1 group-title="芒果TV" tvg-name="湖南爱晚",湖南爱晚
-https://padqq.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTgwLjE1My4xNjAuOCZ0ZXJtPTQmbWFjaWQ9ZDlkY2RmMDYtN2MyNC00NjFiLTkyYmMtNjUzNDBkMjFmNTU5JnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPXFxX3Bob25lX2xpdmUmZXM9MTc5Nzg3Nzg2MyZ1dWlkPTQ0MWQ5NjUyNTRjMDQwNDZhMmM2ZmE1ZDE0MTQ1Zjk3JnM9ZDY0MWI4MWE2YjZjZDFkNDJlMzljZmNhMjM1MWRmY2EmdWlkPSZuZHY9cGNfd2ViLWltZ290di1wY2g1LTEuMi4zJnY9MiZhcz0wJl9jYXJDb2RlPTA,/HNGGMPP360.m3u8
+https://padqq.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTgwLjE1My4xNjAuOCZ0ZXJtPTQmbWFjaWQ9ZDlkY2RmMDYtN2MyNC00NjFiLTkyYmMtNjUzNDBkMjFmNTU5JnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPXFxX3Bob25lX2xpdmUmZXM9MTc5Nzg4MTQ3NCZ1dWlkPTM0NjE5MTcxN2I3ZTQ5M2M4ZDcwNWY4MGZiNWJjYjRmJnM9ZjU5MWIyNDBjZDhlZGRlNGUzYjNlMDhjZjRmMDM1YzkmdWlkPSZuZHY9cGNfd2ViLWltZ290di1wY2g1LTEuMi4zJnY9MiZhcz0wJl9jYXJDb2RlPTA,/HNGGMPP360.m3u8
 #EXTINF:-1 group-title="芒果TV" tvg-name="国际频道",国际频道
-https://padal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTgwLjE1My4xNjAuOCZ0ZXJtPTQmbWFjaWQ9ZDlkY2RmMDYtN2MyNC00NjFiLTkyYmMtNjUzNDBkMjFmNTU5JnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWFsX3Bob25lMyZlcz0xNzk3ODc3ODcxJnV1aWQ9NWMwOWQ1MzEzM2IwNDc5ZmE4ZWM5NGRjNjg0ZjIyODEmcz0xNmNiMjM4YTZiNzUxOTE4NDNmYmNiY2IwZGIwNzI4ZSZ1aWQ9Jm5kdj1wY193ZWItaW1nb3R2LXBjaDUtMS4yLjMmdj0yJmFzPTAmX2NhckNvZGU9MA,,/HNGJMPP360.m3u8
+https://padal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTgwLjE1My4xNjAuOCZ0ZXJtPTQmbWFjaWQ9ZDlkY2RmMDYtN2MyNC00NjFiLTkyYmMtNjUzNDBkMjFmNTU5JnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWFsX3Bob25lMyZlcz0xNzk3ODgxNDgzJnV1aWQ9ZWRmYzhmZmFmNTczNDcwZTk0M2FiODUwNjMxOTg2ZmMmcz1iMzFjZTkwNzE0MWI5ZmJhZTFlNjJkNTQ2ZjBkMWZhZSZ1aWQ9Jm5kdj1wY193ZWItaW1nb3R2LXBjaDUtMS4yLjMmdj0yJmFzPTAmX2NhckNvZGU9MA,,/HNGJMPP360.m3u8
 #EXTINF:-1 group-title="芒果TV" tvg-name="快乐垂钓",快乐垂钓
-https://padqq.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTgwLjE1My4xNjAuOCZ0ZXJtPTQmbWFjaWQ9ZDlkY2RmMDYtN2MyNC00NjFiLTkyYmMtNjUzNDBkMjFmNTU5JnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPXFxX3Bob25lX2xpdmUmZXM9MTc5Nzg3Nzg3OSZ1dWlkPTc2M2I2NjUwYTFmMjQyMWRiMWI5ZTEzZTM2MDRlYTUxJnM9MmJmYTZlYmIyOTI5YjkzNzc1ZjVhOTUxZWEzY2ExNWUmdWlkPSZuZHY9cGNfd2ViLWltZ290di1wY2g1LTEuMi4zJnY9MiZhcz0wJl9jYXJDb2RlPTA,/KLCDMPP360.m3u8
+https://padqq.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTgwLjE1My4xNjAuOCZ0ZXJtPTQmbWFjaWQ9ZDlkY2RmMDYtN2MyNC00NjFiLTkyYmMtNjUzNDBkMjFmNTU5JnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPXFxX3Bob25lX2xpdmUmZXM9MTc5Nzg4MTQ4NCZ1dWlkPWIyYmQxYjkxMGQ0ZTQyY2ViNzgzOGY4NWU3OGNlNDcyJnM9OTc3ZTYwOWIxNmE4MDEyOTNjMDkyM2ExMWM3NWIyMDUmdWlkPSZuZHY9cGNfd2ViLWltZ290di1wY2g1LTEuMi4zJnY9MiZhcz0wJl9jYXJDb2RlPTA,/KLCDMPP360.m3u8
 #EXTINF:-1 group-title="芒果TV" tvg-name="长沙新闻综合",长沙新闻综合
-https://padqq.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTgwLjE1My4xNjAuOCZ0ZXJtPTQmbWFjaWQ9ZDlkY2RmMDYtN2MyNC00NjFiLTkyYmMtNjUzNDBkMjFmNTU5JnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPXFxX3Bob25lX2xpdmUmZXM9MTc5Nzg3Nzg4OCZ1dWlkPTM5YjgzMmI5MjMyYjRkN2U4Y2EyYjMyYThkMmY2YmU1JnM9NjU2NDZmMmFjOGQxN2Q2YWM5NDhmZDRiYzg1NDgzYTImdWlkPSZuZHY9cGNfd2ViLWltZ290di1wY2g1LTEuMi4zJnY9MiZhcz0wJl9jYXJDb2RlPTA,/CSXWMPP360.m3u8
+https://padhw.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTgwLjE1My4xNjAuOCZ0ZXJtPTQmbWFjaWQ9ZDlkY2RmMDYtN2MyNC00NjFiLTkyYmMtNjUzNDBkMjFmNTU5JnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWh3X3Bob25lJmVzPTE3OTc4ODE0ODYmdXVpZD02NWNlNDRjNjFmNDk0ODgzYjVkZmM4NTA0ZjE0MTFkOCZzPTQwMDdhYTlkZTkwN2FmYzE5ZGU0YTM2OTJhN2EwNzk0JnVpZD0mbmR2PXBjX3dlYi1pbWdvdHYtcGNoNS0xLjIuMyZ2PTImYXM9MCZfY2FyQ29kZT0w/CSXWMPP360.m3u8
 #EXTINF:-1 group-title="芒果TV" tvg-name="长沙政法",长沙政法
-https://padqq.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTgwLjE1My4xNjAuOCZ0ZXJtPTQmbWFjaWQ9ZDlkY2RmMDYtN2MyNC00NjFiLTkyYmMtNjUzNDBkMjFmNTU5JnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPXFxX3Bob25lX2xpdmUmZXM9MTc5Nzg3Nzg5NCZ1dWlkPTJmNzg0ZGQ0YTZkYjQ0NzU5M2UzNGM5Mjk5ODRlOTdlJnM9Mzk0M2YxMzkxMTE3YmI5MjI4ZjkyNzJmNjQxN2JiMWImdWlkPSZuZHY9cGNfd2ViLWltZ290di1wY2g1LTEuMi4zJnY9MiZhcz0wJl9jYXJDb2RlPTA,/CSZFMPP360.m3u8
+https://padqq.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTgwLjE1My4xNjAuOCZ0ZXJtPTQmbWFjaWQ9ZDlkY2RmMDYtN2MyNC00NjFiLTkyYmMtNjUzNDBkMjFmNTU5JnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPXFxX3Bob25lX2xpdmUmZXM9MTc5Nzg4MTQ4OSZ1dWlkPTYwMjA5ZDc2N2JiYjRiOWFiN2Q4OWUxYzQzNjE2OTFlJnM9MDI4YjgzNDUxZjY3MjNmMjU5OTE2Y2VhYzI5NWIyMDYmdWlkPSZuZHY9cGNfd2ViLWltZ290di1wY2g1LTEuMi4zJnY9MiZhcz0wJl9jYXJDb2RlPTA,/CSZFMPP360.m3u8
 #EXTINF:-1 group-title="浙江" tvg-name="浙江卫视",浙江卫视
-https://zwebl03.cztv.com/live/channel011080Pnew.m3u8?auth_key=1797849095555-0-0-1280a65da7e452b350c55d445faba152
+https://zwebl04.cztv.com/live/channel011080Pnew.m3u8?auth_key=1797852690168-0-0-788fbbe74f6eec86991946438ac3c494
 #EXTINF:-1 group-title="浙江" tvg-name="浙江卫视",浙江卫视
-https://zwebl03.cztv.com/live/channel01720Pnew.m3u8?auth_key=1797849095555-0-0-4d081825921091d0907337120ea43378
+https://zwebl04.cztv.com/live/channel01720Pnew.m3u8?auth_key=1797852690168-0-0-f7b7fcb469d9fec50589a41787aca836
 #EXTINF:-1 group-title="浙江" tvg-name="钱江都市",钱江都市
-https://zwebl04.cztv.com/live/channel021080Pnew.m3u8?auth_key=1797849095951-0-0-d2e838e921f60d800e9ba81108518025
+https://zwebl02.cztv.com/live/channel021080Pnew.m3u8?auth_key=1797852690601-0-0-552f2da8573a99a6a258915812dcb275
 #EXTINF:-1 group-title="浙江" tvg-name="钱江都市",钱江都市
-https://zwebl04.cztv.com/live/channel02720Pnew.m3u8?auth_key=1797849095951-0-0-91d2f282b4a040b8e57b543540047749
+https://zwebl02.cztv.com/live/channel02720Pnew.m3u8?auth_key=1797852690601-0-0-f3427b3bcd06742be8657ed3440ebd2d
 #EXTINF:-1 group-title="浙江" tvg-name="经济生活",经济生活
-https://zwebl04.cztv.com/live/channel031080Pnew.m3u8?auth_key=1797849096418-0-0-0da5da163d4792f9d92109250ff6b65e
+https://zwebl03.cztv.com/live/channel031080Pnew.m3u8?auth_key=1797852691024-0-0-89a8d7ce845385a3fe11d7d1c7f78e2a
 #EXTINF:-1 group-title="浙江" tvg-name="经济生活",经济生活
-https://zwebl04.cztv.com/live/channel03720Pnew.m3u8?auth_key=1797849096418-0-0-e24d62510d81c9ce75469e3359dd8379
+https://zwebl03.cztv.com/live/channel03720Pnew.m3u8?auth_key=1797852691024-0-0-56d95858090e33dbea58280f443985f3
 #EXTINF:-1 group-title="浙江" tvg-name="教科影视",教科影视
-https://zwebl04.cztv.com/live/channel041080Pnew.m3u8?auth_key=1797849096869-0-0-73222905a6645735abe440d7c22607d4
+https://zwebl06.cztv.com/live/channel041080Pnew.m3u8?auth_key=1797852691504-0-0-a58034113aa1866f3995743fc8abcad2
 #EXTINF:-1 group-title="浙江" tvg-name="教科影视",教科影视
-https://zwebl04.cztv.com/live/channel04720Pnew.m3u8?auth_key=1797849096869-0-0-dc90d3bb68a4b52640ab3bf171fb1d20
+https://zwebl06.cztv.com/live/channel04720Pnew.m3u8?auth_key=1797852691504-0-0-0cb05c5e1c7118f9146cff47cfa3baf0
 #EXTINF:-1 group-title="浙江" tvg-name="民生休闲",民生休闲
-https://zwebl04.cztv.com/live/channel061080Pnew.m3u8?auth_key=1797849097319-0-0-dc65a6cce0c35cf59133a965888162e1
+https://zwebl04.cztv.com/live/channel061080Pnew.m3u8?auth_key=1797852691955-0-0-1e8096b88d71439d8cb1e3a7b8d7fb55
 #EXTINF:-1 group-title="浙江" tvg-name="民生休闲",民生休闲
-https://zwebl04.cztv.com/live/channel06720Pnew.m3u8?auth_key=1797849097319-0-0-5f34cc6611c7ed5c7089c5b647b902d1
+https://zwebl04.cztv.com/live/channel06720Pnew.m3u8?auth_key=1797852691955-0-0-fba11fc7442c94d4d9f6bea7f55a2a91
 #EXTINF:-1 group-title="浙江" tvg-name="新闻",新闻
-https://zwebl06.cztv.com/live/channel071080Pnew.m3u8?auth_key=1797849097721-0-0-d6cfe36be3efcfcd4f7a9129f841cc4a
+https://zwebl06.cztv.com/live/channel071080Pnew.m3u8?auth_key=1797852692413-0-0-e122bf29eca35d338985bb74a14ae0b4
 #EXTINF:-1 group-title="浙江" tvg-name="新闻",新闻
-https://zwebl06.cztv.com/live/channel07720Pnew.m3u8?auth_key=1797849097721-0-0-8ddf7e674f61cd4e2f715eddd85e990b
+https://zwebl06.cztv.com/live/channel07720Pnew.m3u8?auth_key=1797852692413-0-0-34b98cbfaf5770269101f7ba23039b4d
 #EXTINF:-1 group-title="浙江" tvg-name="少儿频道",少儿频道
-https://zwebl02.cztv.com/live/channel081080Pnew.m3u8?auth_key=1797849098359-0-0-bc026ff3fd74872e965c49064c19b545
+https://zwebl02.cztv.com/live/channel081080Pnew.m3u8?auth_key=1797852692856-0-0-c925fae1e62865a3bfc9141f8765a1c3
 #EXTINF:-1 group-title="浙江" tvg-name="少儿频道",少儿频道
-https://zwebl02.cztv.com/live/channel08720Pnew.m3u8?auth_key=1797849098359-0-0-6040248e29c90cc14847af418a84eef9
+https://zwebl02.cztv.com/live/channel08720Pnew.m3u8?auth_key=1797852692856-0-0-7dfc994a5b21b000b0eee1c9acc5a45b
 #EXTINF:-1 group-title="浙江" tvg-name="浙江国际",浙江国际
-https://zwebl02.cztv.com/live/channel101080Pnew.m3u8?auth_key=1797849098852-0-0-d08dfa37647a12840d317d19f96a24e7
+https://zwebl06.cztv.com/live/channel101080Pnew.m3u8?auth_key=1797852693301-0-0-d71ae5bc4e2429bdb527935035ddf1c4
 #EXTINF:-1 group-title="浙江" tvg-name="浙江国际",浙江国际
-https://zwebl02.cztv.com/live/channel10720Pnew.m3u8?auth_key=1797849098852-0-0-9dcef57097cf664b027514f8af7b2f98
+https://zwebl06.cztv.com/live/channel10720Pnew.m3u8?auth_key=1797852693301-0-0-d66c88c807e7f76c3ef13eff76a7a0b2
 #EXTINF:-1 group-title="浙江" tvg-name="好易购",好易购
-https://zwebl02.cztv.com/live/channel111080Pnew.m3u8?auth_key=1797849099259-0-0-87d5b45bb41a05d7503ef0e51a0139e7
+https://zwebl06.cztv.com/live/channel111080Pnew.m3u8?auth_key=1797852693763-0-0-bd6f89baa65f8cf458b55130d794aa3e
 #EXTINF:-1 group-title="浙江" tvg-name="好易购",好易购
-https://zwebl02.cztv.com/live/channel11720Pnew.m3u8?auth_key=1797849099259-0-0-0e88731b0d35fb0f837282c5c18504a3
+https://zwebl06.cztv.com/live/channel11720Pnew.m3u8?auth_key=1797852693763-0-0-73d8497018cc70602886e0e1be9a55b0
 #EXTINF:-1 group-title="浙江" tvg-name="之江纪录",之江纪录
-https://zwebl06.cztv.com/live/channel121080Pnew.m3u8?auth_key=1797849099675-0-0-3dca6d8b1f015431b90f1398fc98e207
+https://zwebl06.cztv.com/live/channel121080Pnew.m3u8?auth_key=1797852694200-0-0-a53717ef8ae7afe42e1ac6017a1d3b49
 #EXTINF:-1 group-title="浙江" tvg-name="之江纪录",之江纪录
-https://zwebl06.cztv.com/live/channel12720Pnew.m3u8?auth_key=1797849099675-0-0-7d36abdd306895a08cfba61bebd4f8cd
+https://zwebl06.cztv.com/live/channel12720Pnew.m3u8?auth_key=1797852694200-0-0-6650e6c297b5b90bd4587a92b3470e3e
