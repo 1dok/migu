@@ -1,4 +1,4 @@
-# iptv_alive — 咪咕央视直播源（CF Worker 云端自动刷新）
+# iptv_alive — 咪咕央视直播源（CF Worker 云端自动刷新）仅供测试
 
 **TVBox 直播源（每 30 分钟自动更新 token）：**
 
