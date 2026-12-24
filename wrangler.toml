@@ -6,7 +6,7 @@ compatibility_flags = ["nodejs_compat"]
 
 [[kv_namespaces]]
 binding = "PLAYLISTS"
-id = "等创建KV后再填写真实ID"
+id = "f8f4ce7b2d3f456cbab2cca2ddd2175a"
 
 [triggers]
 crons = ["*/30 * * * *"]
