@@ -1,4 +1,3 @@
-
 name = "migu-test"
 main = "worker_migu.js"
 compatibility_date = "2026-12-24"
@@ -10,3 +9,17 @@ id = "f8f4ce7b2d3f456cbab2cca2ddd2175a"
 
 [triggers]
 crons = ["*/30 * * * *"]
+
+[observability.logs]
+enabled = true
+head_sampling_rate = 1
+invocation_logs = true
+persist = true
+
+[observability.traces]
+enabled = false
+head_sampling_rate = 1
+persist = true
+
+[observability.issues]
+enabled = false
